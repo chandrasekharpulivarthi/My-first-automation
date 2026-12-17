@@ -1,4 +1,4 @@
-# My-first-automation
+
 # Automated Post Generation & Publishing (n8n Workflow)
 
 An automated [n8n](https://n8n.io/) workflow (`My workflow 911506`) that watches a Google Sheet for updates, processes the data through two chained Google Gemini LLM steps, and automatically creates a post.
